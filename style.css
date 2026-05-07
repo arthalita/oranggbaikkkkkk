@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f5f6ff;
+    color: #333;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(90deg,#7b68ee,#6a5acd);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+header h1{
+    font-size: 28px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #ffe066;
+}
+
+/* HERO */
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.hero-text{
+    max-width: 500px;
+}
+
+.hero-text h2{
+    font-size: 45px;
+    color: #6a5acd;
+    margin-bottom: 20px;
+}
+
+.hero-text p{
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.hero-text button{
+    padding: 12px 25px;
+    border: none;
+    background: #6a5acd;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hero-text button:hover{
+    background: #5848c2;
+}
+
+.hero-image img{
+    width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* TITLE */
+.title{
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+    color: #6a5acd;
+}
+
+/* ABOUT */
+#about{
+    padding: 60px;
+}
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    background: white;
+    width: 300px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card h3{
+    color: #6a5acd;
+    margin-bottom: 15px;
+}
+
+/* PRODUK */
+#produk{
+    padding: 60px;
+}
+
+.produk-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.produk-card{
+    background: white;
+    width: 280px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.produk-card:hover{
+    transform: scale(1.05);
+}
+
+.produk-card img{
+    width: 100px;
+    margin-bottom: 20px;
+}
+
+.produk-card h3{
+    color: #6a5acd;
+    margin-bottom: 10px;
+}
+
+.produk-card p{
+    margin-bottom: 15px;
+}
+
+/* KONTAK */
+#kontak{
+    padding: 60px;
+}
+
+.contact-box{
+    width: 350px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-box input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.contact-box button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #6a5acd;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contact-box button:hover{
+    background: #5848c2;
+}
+
+#hasil{
+    margin-top: 20px;
+    text-align: center;
+    color: green;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer{
+    background: #6a5acd;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
